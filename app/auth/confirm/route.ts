@@ -17,6 +17,21 @@ export async function GET(request: NextRequest) {
       token_hash,
     });
     if (!error) {
+      // Check if user needs to choose type
+      const { data: { user } } = await supabase.auth.getUser();
+      if (user) {
+        const { data: profile } = await supabase
+          .from("profiles")
+          .select("user_type")
+          .eq("id", user.id)
+          .single();
+        
+        // If no user type set, redirect to choose type
+        if (!profile?.user_type) {
+          redirect("/auth/choose-type");
+        }
+      }
+      
       // redirect user to specified redirect URL or root of app
       redirect(next);
     } else {
