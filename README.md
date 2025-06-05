@@ -130,7 +130,7 @@ graph TB
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/seu-usuario/geratreino.git
+git clone https://github.com/tavaresgmg/geratreino.git
 cd geratreino
 ```
 
@@ -191,8 +191,8 @@ Acesse `http://localhost:3000` 🎉
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/guilhermetavares">
-        <img src="https://github.com/guilhermetavares.png" width="100px;" alt=""/>
+      <a href="https://github.com/tavaresgmg">
+        <img src="https://github.com/tavaresgmg.png" width="100px;" alt=""/>
         <br />
         <sub><b>Guilherme Tavares</b></sub>
       </a>
