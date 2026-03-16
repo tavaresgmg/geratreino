@@ -167,7 +167,7 @@ Acesse `http://localhost:3000` 🎉
 ### Projeções
 - **Ano 1**: R$ 600k (1.000 personal trainers)
 - **Ano 2**: R$ 6M (5.000 personals + 10.000 clientes)
-- **Ano 3**: R$ 24M (expansão LATAM)
+- **Ano 3**: R$ 24M (expansão internacional)
 
 ## 🔒 Segurança & Compliance
 
