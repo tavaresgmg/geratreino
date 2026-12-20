@@ -8,7 +8,6 @@ A API do GeraTreino segue padrões RESTful e utiliza autenticação JWT via Supa
 
 ```
 Desenvolvimento: http://localhost:3000/api
-Produção: https://geratreino.com.br/api
 ```
 
 ## Autenticação

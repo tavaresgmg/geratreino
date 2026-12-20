@@ -195,8 +195,8 @@
 
 - 📧 Email: contato@gtechgo.com
 - 📱 WhatsApp: +55 62 99212-0296
-- 🌐 Website: [geratreino.com.br](https://geratreino.com.br)
-- 💻 GitHub: [github.com/guilhermetavares/geratreino](https://github.com/guilhermetavares/geratreino)
+- 🌐 Website: [GTech](https://gtechgo.com/)
+- 💻 GitHub: [github.com/tavaresgmg/geratreino](https://github.com/tavaresgmg/geratreino)
 
 ### Live Demo Available
 Schedule a personalized demo to see:

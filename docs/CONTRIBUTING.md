@@ -14,7 +14,7 @@ git clone https://github.com/seu-usuario/geratreino.git
 cd geratreino
 
 # Adicione o repositório original como upstream
-git remote add upstream https://github.com/geratreino/geratreino.git
+git remote add upstream https://github.com/tavaresgmg/geratreino.git
 ```
 
 ### 2. Branch de Feature
