@@ -2,9 +2,11 @@
 
 O GeraTreino é uma aplicação em Next.js e TypeScript para criar planos de treino a partir do perfil do aluno. Reúne os fluxos de alunos e personal trainers, autenticação com Supabase, geração com a API da OpenAI e pagamentos com Stripe.
 
-[Ver a página inicial](public/screenshots/landing.png) · [Configurar o projeto](docs/SETUP.md) · [Arquitetura](docs/ARCHITECTURE.md)
+[Ver captura completa](public/screenshots/landing.png) · [Configurar o projeto](docs/SETUP.md) · [Arquitetura](docs/ARCHITECTURE.md)
 
-![GeraTreino](public/images/banner.png)
+[![Página inicial do GeraTreino em uma captura do projeto](docs/images/overview.webp)](public/screenshots/landing.png)
+
+A imagem mostra a página na época do projeto. Para experimentar a aplicação, use a [versão local](#execução-local).
 
 ## Do formulário ao plano de treino
 
